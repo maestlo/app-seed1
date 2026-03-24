@@ -7,7 +7,7 @@ export default function HomePage() {
       <section className='bg-gradient-to-r from-blue-900 to-blue-600
         text-white py-32 text-center'>
         <h1 className='text-5xl font-bold mb-4'>
-          패션코리아
+          패션코리아 by KOO_SI_G
         </h1>
         <p className='text-xl text-blue-200 mb-8'>
           아름다운 삶을 위한 최고의 의류
